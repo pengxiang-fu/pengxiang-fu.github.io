@@ -35,14 +35,14 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
 <p style="margin-top:-0.4rem;font-size:0.85em;color:#666;"><sup>*</sup> Corresponding author; <sup>†</sup> Equal contribution.</p>
 
 <div style="display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;margin:0.5rem 0 1.5rem;">
-  <img src="/images/bone-detr-architecture.png" alt="Bone-DETR overall architecture, Global Structure Guidance Module, and Adaptive Progressive Memory" style="display:block;flex:1 1 320px;width:45%;max-width:45%;min-width:280px;aspect-ratio:16/9;object-fit:contain;background:#fff;margin:0;border-radius:12px;">
+  <img src="/images/bone-detr-architecture-v2.png" alt="Bone-DETR overall architecture, Global Structure Guidance Module, and Adaptive Progressive Memory" style="display:block;flex:1 1 320px;width:45%;max-width:45%;min-width:280px;aspect-ratio:16/9;object-fit:contain;background:#fff;margin:0;border-radius:12px;">
   <div style="flex:1 1 320px;min-width:280px;">
     <p style="margin:0;"><strong>Bone-DETR: Skeletal Context and Progressive Memory for Extremity Fracture Localization</strong><br>
     <u><strong>Pengxiang Fu</strong></u>, Bin Guan<sup>*</sup>, Jinkun Yao<br>
     <em>Expert Systems with Applications (ESWA), 2026</em>. <span class="metric-highlight">IF = 9.4</span>.</p>
     <p style="margin:0.65rem 0 0;font-size:0.9em;">Bone-DETR addresses limited global context and underused multi-depth features in extremity fracture localization. By introducing Global Structure Guidance and Adaptive Progressive Memory, it improves fracture localization in X-ray images, with consistent gains on lower-limb and pediatric wrist datasets.</p>
     <div class="paper-actions">
-    <a href="https://doi.org/10.1016/j.eswa.2026.135267" class="paper-action" target="_blank" rel="noopener noreferrer">Paper</a>
+    <a href="/files/Bone-DETR.pdf" class="paper-action" target="_blank" rel="noopener noreferrer" type="application/pdf">Paper</a>
     <details class="paper-bibtex">
       <summary class="paper-action">BibTeX</summary>
       <pre><code>@article{fu2026bonedetr,
