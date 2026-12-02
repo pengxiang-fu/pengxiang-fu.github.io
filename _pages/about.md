@@ -40,6 +40,7 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
     <p style="margin:0;"><strong>ReLaTe: Registration-Driven Multi-Scale Latent-Space Optimization for Temporally Consistent Fetal Brain Atlas Construction</strong><br>
     <u><strong>Pengxiang Fu</strong></u><sup>†</sup>, Kai Zhang<sup>†</sup>, Shijie Huang, Fangmei Zhu, Zhongxiang Ding, Dinggang Shen<sup>*</sup><br>
     <em>In preparation.</em></p>
+    <p style="margin:0.65rem 0 0;font-size:0.9em;">We propose ReLaTe, a registration-driven framework that combines multi-scale latent-space optimization and temporal refinement to construct anatomically detailed, temporally consistent fetal brain atlases. We publicly release paired T2-weighted MRI and tissue segmentation atlases spanning 22–37 gestational weeks to support spatial normalization and broader research on fetal brain development.</p>
     <div class="paper-actions">
       <a href="https://github.com/pengxiang-fu/ReLaTe/" class="paper-action" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>&nbsp;GitHub</a>
     </div>
