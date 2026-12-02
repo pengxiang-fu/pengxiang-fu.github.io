@@ -35,6 +35,15 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
 <p style="margin-top:-0.4rem;font-size:0.85em;color:#666;"><sup>*</sup> Corresponding author; <sup>†</sup> Equal contribution.</p>
 
 <div style="display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;margin:0.5rem 0 1.5rem;">
+  <img src="/images/relate-framework.png" alt="ReLaTe framework for fetal brain atlas construction" style="display:block;flex:1 1 320px;width:45%;max-width:45%;min-width:280px;aspect-ratio:16/9;object-fit:contain;background:#fff;margin:0;border-radius:12px;">
+  <div style="flex:1 1 320px;min-width:280px;">
+    <p style="margin:0;"><strong>ReLaTe: Registration-Driven Multi-Scale Latent-Space Optimization for Temporally Consistent Fetal Brain Atlas Construction</strong><br>
+    <u><strong>Pengxiang Fu</strong></u><sup>†</sup>, Kai Zhang<sup>†</sup>, Shijie Huang, Fangmei Zhu, Zhongxiang Ding, Dinggang Shen<sup>*</sup><br>
+    <em>In preparation.</em></p>
+  </div>
+</div>
+
+<div style="display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;margin:0.5rem 0 1.5rem;">
   <img src="/images/bone-detr-architecture-v2.png" alt="Bone-DETR overall architecture, Global Structure Guidance Module, and Adaptive Progressive Memory" style="display:block;flex:1 1 320px;width:45%;max-width:45%;min-width:280px;aspect-ratio:16/9;object-fit:contain;background:#fff;margin:0;border-radius:12px;">
   <div style="flex:1 1 320px;min-width:280px;">
     <p style="margin:0;"><strong>Bone-DETR: Skeletal Context and Progressive Memory for Extremity Fracture Localization</strong><br>
