@@ -25,11 +25,11 @@ author:
   avatar           : "images/pengxiang-fu.jpg"
   bio              : "Master's Student in Biomedical Engineering at ShanghaiTech University"
   location         : "Shanghai, China"
-  employer         : "ShanghaiTech University"
+  employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=RRV3wSMAAAAJ&hl=zh-CN"
   email            : "fupx2026@shanghaitech.edu.cn"
-  wechat           : "/images/wechat-qr.jpg"
+  wechat           :
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -44,7 +44,7 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : # e.g., "linkedin username"
+  linkedin         : "pengxiang-fu-5a213a403/"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : # e.g., "https://orcid.org/xxxx"
   pinterest        :
