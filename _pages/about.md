@@ -40,6 +40,9 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
     <p style="margin:0;"><strong>ReLaTe: Registration-Driven Multi-Scale Latent-Space Optimization for Temporally Consistent Fetal Brain Atlas Construction</strong><br>
     <u><strong>Pengxiang Fu</strong></u><sup>†</sup>, Kai Zhang<sup>†</sup>, Shijie Huang, Fangmei Zhu, Zhongxiang Ding, Dinggang Shen<sup>*</sup><br>
     <em>In preparation.</em></p>
+    <div class="paper-actions">
+      <a href="https://github.com/pengxiang-fu/ReLaTe/" class="paper-action" target="_blank" rel="noopener noreferrer">Code</a>
+    </div>
   </div>
 </div>
 
