@@ -42,16 +42,16 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
     <em>Expert Systems with Applications (ESWA), 2026</em>. <span class="metric-highlight">IF = 9.4</span>.</p>
     <p style="margin:0.65rem 0 0;font-size:0.9em;">Bone-DETR addresses limited global context and underused multi-depth features in extremity fracture localization. By introducing Global Structure Guidance and Adaptive Progressive Memory, it improves fracture localization in X-ray images, with consistent gains on lower-limb and pediatric wrist datasets.</p>
     <div class="paper-actions">
-    <a href="/files/Bone-DETR.pdf" class="paper-action" target="_blank" rel="noopener noreferrer" type="application/pdf">Paper</a>
+    <a href="https://www.sciencedirect.com/science/article/pii/S0957417426041692" class="paper-action" target="_blank" rel="noopener noreferrer">Paper</a>
     <details class="paper-bibtex">
       <summary class="paper-action">BibTeX</summary>
-      <pre><code>@article{fu2026bonedetr,
-  title = { {Bone-DETR}: Skeletal Context and Progressive Memory for Extremity Fracture Localization},
-  author = {Fu, Pengxiang and Guan, Bin and Yao, Jinkun},
-  journal = {Expert Systems with Applications},
-  year = {2026},
-  pages = {135267},
-  doi = {10.1016/j.eswa.2026.135267}
+      <pre><code>@article{fu2026bone,
+  title={Bone-DETR: Skeletal Context and Progressive Memory for Extremity Fracture Localization},
+  author={Fu, Pengxiang and Guan, Bin and Yao, Jinkun},
+  journal={Expert Systems with Applications},
+  pages={135267},
+  year={2026},
+  publisher={Elsevier}
 }</code></pre>
     </details>
     </div>
