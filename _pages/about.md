@@ -37,7 +37,7 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
 <div style="margin:0.5rem 0 1.5rem;">
   <div style="min-width:0;">
     <p style="margin:0;"><strong>ReLaTe: Registration-Driven Multi-Scale Latent-Space Optimization for Temporally Consistent Fetal Brain Atlas Construction</strong><br>
-    <u><strong>Pengxiang Fu</strong></u><sup>†</sup>, Kai Zhang<sup>†</sup>, Shijie Huang, Fangmei Zhu, Zhongxiang Ding, Dinggang Shen<sup>*</sup><br>
+    <u><strong style="color:#202124;">Pengxiang Fu</strong></u><sup>†</sup>, Kai Zhang<sup>†</sup>, Shijie Huang, Fangmei Zhu, Zhongxiang Ding, Dinggang Shen<sup>*</sup><br>
     <em>In preparation.</em></p>
     <div class="paper-actions">
       <a href="https://github.com/pengxiang-fu/ReLaTe/" class="paper-action" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>&nbsp;GitHub</a>
@@ -48,7 +48,7 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
 <div style="margin:0.5rem 0 1.5rem;">
   <div style="min-width:0;">
     <p style="margin:0;"><strong>Bone-DETR: Skeletal Context and Progressive Memory for Extremity Fracture Localization</strong><br>
-    <u><strong>Pengxiang Fu</strong></u>, Bin Guan<sup>*</sup>, Jinkun Yao<br>
+    <u><strong style="color:#202124;">Pengxiang Fu</strong></u>, Bin Guan<sup>*</sup>, Jinkun Yao<br>
     <em>Expert Systems with Applications (ESWA), 2026</em>. <span class="metric-highlight">IF = 9.4</span>.</p>
     <div class="paper-actions">
     <a href="https://www.sciencedirect.com/science/article/pii/S0957417426041692" class="paper-action" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -70,7 +70,7 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
 <div style="margin:0.5rem 0 1.5rem;">
   <div style="min-width:0;">
     <p style="margin:0;"><strong>Predefined-Time Synchronization Control of Fractional-Order Multi-modal Memristive Neural Networks</strong><br>
-    Mengwei Niu<sup>†</sup>, <u><strong>Pengxiang Fu</strong></u><sup>†</sup>, Hui Zhao<sup>*</sup>, Sijie Niu, Xizhan Gao, Mingwen Zheng, Lixiang Li<br>
+    Mengwei Niu<sup>†</sup>, <u><strong style="color:#202124;">Pengxiang Fu</strong></u><sup>†</sup>, Hui Zhao<sup>*</sup>, Sijie Niu, Xizhan Gao, Mingwen Zheng, Lixiang Li<br>
     <em>2025 International Joint Conference on Neural Networks (IJCNN 2025)</em></p>
     <div class="paper-actions">
     <a href="https://doi.org/10.1109/IJCNN64981.2025.11228438" class="paper-action" target="_blank" rel="noopener noreferrer">Paper</a>
