@@ -49,18 +49,20 @@ My research focuses on **medical image analysis** and **fetal brain atlas constr
   <div style="min-width:0;">
     <p style="margin:0;"><strong>Bone-DETR: Skeletal Context and Progressive Memory for Extremity Fracture Localization</strong><br>
     <u><strong style="color:#202124;">Pengxiang Fu</strong></u>, Bin Guan<sup>*</sup>, Jinkun Yao<br>
-    <em>Expert Systems with Applications (ESWA), 2026</em>. <span class="metric-highlight">IF = 9.4</span>.</p>
+    <em>Expert Systems with Applications (ESWA), 2027</em>. <span class="metric-highlight">IF = 9.4</span>.</p>
     <div class="paper-actions">
     <a href="https://www.sciencedirect.com/science/article/pii/S0957417426041692" class="paper-action" target="_blank" rel="noopener noreferrer">Paper</a>
     <details class="paper-bibtex">
       <summary class="paper-action">BibTeX</summary>
-      <pre><code>@article{fu2026bone,
-  title={Bone-DETR: Skeletal Context and Progressive Memory for Extremity Fracture Localization},
+      <pre><code>@article{fu2027bone,
+  title={ {Bone-DETR}: Skeletal context and progressive memory for extremity fracture localization},
   author={Fu, Pengxiang and Guan, Bin and Yao, Jinkun},
   journal={Expert Systems with Applications},
+  volume={338},
   pages={135267},
-  year={2026},
-  publisher={Elsevier}
+  year={2027},
+  publisher={Elsevier},
+  doi={10.1016/j.eswa.2026.135267}
 }</code></pre>
     </details>
     </div>
