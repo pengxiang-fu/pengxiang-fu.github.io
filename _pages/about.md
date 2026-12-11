@@ -137,6 +137,7 @@ My research focuses on **medical image analysis**, particularly **medical atlas 
 - <img class="education-logo" src="/images/university-of-jinan-logo.png" alt="University of Jinan logo"> **2021–2026**, B.Eng. in Computer Science and Technology, [University of Jinan](https://www.ujn.edu.cn/). Undergraduate research supervisors: [Prof. Hui Zhao](https://yjs.ujn.edu.cn/info/1212/13116.htm) and [Prof. Bin Guan](https://space.bilibili.com/52502322). Prof. Guan is also a well-known <a href="https://www.counter-strike.net/"><img src="https://cdn.fastly.steamstatic.com/apps/csgo/images/csgo_react/global/logo_cs_sm_blk.svg" alt="" aria-hidden="true" style="height:1em;width:auto;vertical-align:-0.15em;margin-right:0.2em;">Counter-Strike</a> content creator.
 
 <div class="visitor-count" style="margin-top:2rem;" aria-live="polite">
-  <span id="busuanzi_container_site_uv"><i class="fas fa-user" aria-hidden="true"></i> Visitors <span id="busuanzi_value_site_uv">—</span></span>
+  <span id="vercount_container_site_uv"><i class="fas fa-user" aria-hidden="true"></i> Visitors <span id="vercount_value_site_uv">—</span></span>
+  <span id="visitor-count-status" hidden></span>
 </div>
 <script src="/assets/js/visitor-count.js" defer></script>
